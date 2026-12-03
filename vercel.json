@@ -15,6 +15,11 @@
   },
   "redirects": [
     {
+      "source": "/admin",
+      "destination": "/admin/",
+      "permanent": true
+    },
+    {
       "source": "/archives/:num",
       "destination": "/:num",
       "permanent": true

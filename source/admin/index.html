@@ -7,6 +7,8 @@
 <meta name="force-rendering" content="webkit">
 <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
 <title>内容管理器 · 索玛博客</title>
+<!-- 固定 config 绝对路径：访问 /admin（无尾斜杠）时 CMS 默认会把 config.yml 解析成 /config.yml 导致 404 -->
+<link rel="cms-config-url" type="text/yaml" href="/admin/config.yml">
 <style>
   html, body { margin: 0; padding: 0; height: 100%; background: #1a1a1a; }
   .w7-boot {
