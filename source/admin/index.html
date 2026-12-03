@@ -55,7 +55,7 @@
   var boot = document.getElementById('w7boot');
   var start = Date.now();
   var timer = setInterval(function () {
-    var mounted = document.querySelector('#root, .cms-root, [class*="app-main"]');
+    var mounted = document.querySelector('#root, #nc-root, [id*="sveltia"], [class*="sveltia"], .cms-root, [class*="app-main"]');
     if (mounted || Date.now() - start > 5000) {
       clearInterval(timer);
       boot.classList.add('hide');
@@ -65,8 +65,9 @@
 })();
 </script>
 
-<script src="https://cdn.jsdelivr.net/npm/decap-cms@3.19.0/dist/decap-cms.js"
-        onerror="var s=document.createElement('script');s.src='https://unpkg.com/decap-cms@3.19.0/dist/decap-cms.js';document.body.appendChild(s);"></script>
+<!-- Sveltia CMS：Decap CMS 的现代继任者，config.yml 与 OAuth 配置完全兼容，无需改动 -->
+<script src="https://cdn.jsdelivr.net/npm/@sveltia/cms/dist/sveltia-cms.js"
+        onerror="var s=document.createElement('script');s.src='https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js';document.body.appendChild(s);"></script>
 
 </body>
 </html>
