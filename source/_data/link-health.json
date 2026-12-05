@@ -1,313 +1,317 @@
 {
-  "checkedAt": "2026-12-04 18:27",
+  "checkedAt": "2026-12-05 10:42",
   "sites": {
+    "https://kokorotsuki.com": {
+      "name": "零ちゃんの委任手帳",
+      "ok": true,
+      "code": 200,
+      "ms": 701,
+      "failCount": 0,
+      "lastOk": "2026-12-05 10:42"
+    },
     "https://www.ba7nyw.com/": {
       "name": "BA7NYW的菓子工房",
       "ok": true,
       "code": 200,
-      "ms": 769,
+      "ms": 704,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
     },
     "https://liwanr.com": {
       "name": "liWanr",
       "ok": true,
       "code": 200,
-      "ms": 132,
+      "ms": 130,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
-    },
-    "https://kokorotsuki.com": {
-      "name": "零ちゃんの委任手帳",
-      "ok": true,
-      "code": 200,
-      "ms": 918,
-      "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
     },
     "https://www.cha.la/": {
       "name": "IP纯净度检测",
       "ok": true,
       "code": 200,
-      "ms": 976,
+      "ms": 954,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
     },
     "https://goblincwl.site/": {
       "name": "微光集",
       "ok": true,
       "code": 200,
-      "ms": 1029,
+      "ms": 1052,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
     },
     "https://domain.fish": {
       "name": "Domain.Fish",
       "ok": true,
       "code": 200,
-      "ms": 1107,
+      "ms": 1142,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
     },
     "https://blog.8765777.xyz": {
       "name": "没吃饱的天镜镜",
       "ok": true,
       "code": 200,
-      "ms": 169,
+      "ms": 228,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
     },
     "https://www.j9.gs": {
       "name": "祭酒·故事",
       "ok": true,
       "code": 200,
-      "ms": 2491,
+      "ms": 2912,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
-    },
-    "https://www.fghrsh.net": {
-      "name": "FGHRSH 日记簿",
-      "ok": true,
-      "code": 200,
-      "ms": 1637,
-      "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
     },
     "https://upxuu.com": {
       "name": "upxuu's blog",
       "ok": true,
       "code": 200,
-      "ms": 719,
+      "ms": 551,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
     },
     "https://lcrworld.xyz": {
       "name": "lcrworld",
       "ok": true,
       "code": 200,
-      "ms": 976,
+      "ms": 1128,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
     },
-    "https://blog.byside.top/": {
-      "name": "拥抱日出的小屋",
+    "https://www.fghrsh.net": {
+      "name": "FGHRSH 日记簿",
       "ok": true,
       "code": 200,
-      "ms": 2992,
+      "ms": 3046,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
-    },
-    "https://blog.dao.js.cn/": {
-      "name": "懋和道人",
-      "ok": false,
-      "code": 567,
-      "ms": 1368,
-      "failCount": 24,
-      "lastOk": "2026-11-05 23:55"
-    },
-    "https://exyon.ee/": {
-      "name": "EXYONE的篝火小屋",
-      "ok": true,
-      "code": 403,
-      "ms": 106,
-      "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
     },
     "https://blog.gankudadiz.com/": {
       "name": "gankudadiz",
       "ok": true,
       "code": 200,
-      "ms": 761,
+      "ms": 998,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
     },
-    "https://blog.elysium-stack.cn/": {
-      "name": "ElysiumStack",
+    "https://exyon.ee/": {
+      "name": "EXYONE的篝火小屋",
       "ok": true,
-      "code": 200,
-      "ms": 937,
+      "code": 403,
+      "ms": 85,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
     },
-    "https://blog.el9.cn/": {
-      "name": "老卢",
-      "ok": true,
-      "code": 200,
-      "ms": 1375,
-      "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+    "https://blog.dao.js.cn/": {
+      "name": "懋和道人",
+      "ok": false,
+      "code": 567,
+      "ms": 1610,
+      "failCount": 25,
+      "lastOk": "2026-11-05 23:55"
     },
     "https://www.hansjack.com/": {
       "name": "寒士杰克",
       "ok": true,
       "code": 200,
-      "ms": 2386,
+      "ms": 1715,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
     },
-    "http://www.yveji.com/": {
-      "name": "悦己",
+    "https://blog.elysium-stack.cn/": {
+      "name": "ElysiumStack",
       "ok": true,
       "code": 200,
-      "ms": 787,
+      "ms": 1109,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
     },
     "https://blog.msglbo.cn": {
       "name": "买四个萝卜",
       "ok": true,
       "code": 200,
-      "ms": 1644,
+      "ms": 1092,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
+    },
+    "http://www.yveji.com/": {
+      "name": "悦己",
+      "ok": true,
+      "code": 200,
+      "ms": 666,
+      "failCount": 0,
+      "lastOk": "2026-12-05 10:42"
+    },
+    "https://blog.el9.cn/": {
+      "name": "老卢",
+      "ok": true,
+      "code": 200,
+      "ms": 2518,
+      "failCount": 0,
+      "lastOk": "2026-12-05 10:42"
     },
     "https://lb5.net/": {
       "name": "小野博客",
       "ok": true,
       "code": 200,
-      "ms": 974,
+      "ms": 1102,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
+    },
+    "https://blog.byside.top/": {
+      "name": "拥抱日出的小屋",
+      "ok": true,
+      "code": 200,
+      "ms": 7884,
+      "failCount": 0,
+      "lastOk": "2026-12-05 10:42"
     },
     "https://www.pipishe.com/": {
       "name": "皮皮社",
       "ok": true,
       "code": 200,
-      "ms": 1499,
+      "ms": 882,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
-    },
-    "https://zhuxu.asia/": {
-      "name": "朱某的生活印记",
-      "ok": true,
-      "code": 200,
-      "ms": 7421,
-      "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
     },
     "https://blog.hantaotao.top/": {
       "name": "一世繁华",
       "ok": true,
       "code": 200,
-      "ms": 3387,
+      "ms": 3298,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
-    },
-    "https://www.htaoo.com/": {
-      "name": "核桃小屋",
-      "ok": true,
-      "code": 200,
-      "ms": 778,
-      "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
     },
     "https://okoki.cn/": {
       "name": "趣由心生",
       "ok": true,
       "code": 200,
-      "ms": 3090,
+      "ms": 1231,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
+    },
+    "https://zhuxu.asia/": {
+      "name": "朱某的生活印记",
+      "ok": true,
+      "code": 200,
+      "ms": 9868,
+      "failCount": 0,
+      "lastOk": "2026-12-05 10:42"
     },
     "https://nmsl.cn/": {
       "name": "nmsl.cn",
       "ok": true,
       "code": 200,
-      "ms": 2538,
+      "ms": 2430,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
+    },
+    "https://www.htaoo.com/": {
+      "name": "核桃小屋",
+      "ok": true,
+      "code": 200,
+      "ms": 1469,
+      "failCount": 0,
+      "lastOk": "2026-12-05 10:42"
+    },
+    "https://xgrsir.com/": {
+      "name": "南枝已谢",
+      "ok": true,
+      "code": 200,
+      "ms": 4006,
+      "failCount": 0,
+      "lastOk": "2026-12-05 10:42"
     },
     "https://wqg.life/": {
       "name": "WQG",
       "ok": false,
       "code": "CERT_HAS_EXPIRED",
-      "ms": 2481,
-      "failCount": 9,
+      "ms": 1613,
+      "failCount": 10,
       "lastOk": "2026-11-25 11:50"
     },
     "https://zxs.me/": {
       "name": "仲小树",
       "ok": true,
       "code": 200,
-      "ms": 2375,
+      "ms": 2122,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
-    },
-    "https://xgrsir.com/": {
-      "name": "南枝已谢",
-      "ok": true,
-      "code": 200,
-      "ms": 6702,
-      "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
-    },
-    "https://boke.lu/": {
-      "name": "博客录",
-      "ok": true,
-      "code": 200,
-      "ms": 1206,
-      "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
     },
     "https://bo.ke/": {
       "name": "博客大联盟",
       "ok": true,
       "code": 200,
-      "ms": 1735,
+      "ms": 1027,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
     },
     "https://www.dalao.net/": {
       "name": "大佬论坛",
       "ok": true,
       "code": 403,
-      "ms": 328,
+      "ms": 280,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
     },
     "https://wangxinyang.top": {
       "name": "Wangxinyang",
       "ok": true,
       "code": 200,
-      "ms": 2396,
+      "ms": 2724,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
+    },
+    "https://boke.lu/": {
+      "name": "博客录",
+      "ok": true,
+      "code": 200,
+      "ms": 1022,
+      "failCount": 0,
+      "lastOk": "2026-12-05 10:42"
     },
     "https://storeweb.cn/": {
       "name": "个站商店",
       "ok": true,
       "code": 200,
-      "ms": 1312,
+      "ms": 1044,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
-    },
-    "https://foreverblog.cn/": {
-      "name": "十年之约",
-      "ok": true,
-      "code": 200,
-      "ms": 3531,
-      "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
     },
     "https://liyinwaihe.com/": {
       "name": "礼印外盒",
       "ok": true,
       "code": 200,
-      "ms": 7802,
+      "ms": 3636,
       "failCount": 0,
-      "lastOk": "2026-12-04 18:27"
+      "lastOk": "2026-12-05 10:42"
+    },
+    "https://foreverblog.cn/": {
+      "name": "十年之约",
+      "ok": true,
+      "code": 200,
+      "ms": 3733,
+      "failCount": 0,
+      "lastOk": "2026-12-05 10:42"
     },
     "https://gblw.cn/": {
       "name": "隔壁老王",
       "ok": false,
       "code": "UND_ERR_CONNECT_TIMEOUT",
-      "ms": 20617,
-      "failCount": 24,
+      "ms": 20817,
+      "failCount": 25,
       "lastOk": "2026-11-05 23:55"
     }
   },
   "avatars": {
     "https://www.ba7nyw.com/photos/NTNimage.jpg": {
+      "ok": true,
+      "code": 200
+    },
+    "https://liwanr.com/assets/avatar.png": {
       "ok": true,
       "code": 200
     },
@@ -319,10 +323,6 @@
       "ok": true,
       "code": 200
     },
-    "https://liwanr.com/assets/avatar.png": {
-      "ok": true,
-      "code": 200
-    },
     "https://goblincwl.site/static/Profile_compressed.png": {
       "ok": true,
       "code": 200
@@ -331,19 +331,11 @@
       "ok": true,
       "code": 200
     },
-    "https://q1.qlogo.cn/g?b=qq&nk=2776686748&s=100": {
-      "ok": true,
-      "code": 200
-    },
-    "https://gravatar.fghrsh.net/avatar/9dd067b26526f97064c68b5ce89d60d1": {
-      "ok": true,
-      "code": 200
-    },
     "https://domain.fish/favicon.ico": {
       "ok": true,
       "code": 200
     },
-    "https://upxuu.com/images/me.jpg": {
+    "https://q1.qlogo.cn/g?b=qq&nk=2776686748&s=100": {
       "ok": true,
       "code": 200
     },
@@ -351,13 +343,21 @@
       "ok": true,
       "code": 200
     },
-    "https://pan.huar.net/d/cd1/CDN/archive/uploads/user/j9.gs.img.png": {
+    "https://gravatar.fghrsh.net/avatar/9dd067b26526f97064c68b5ce89d60d1": {
       "ok": true,
-      "code": 403
+      "code": 200
+    },
+    "https://upxuu.com/images/me.jpg": {
+      "ok": true,
+      "code": 200
     },
     "https://lcrworld.xyz/default-avatar.jpeg": {
       "ok": true,
       "code": 200
+    },
+    "https://pan.huar.net/d/cd1/CDN/archive/uploads/user/j9.gs.img.png": {
+      "ok": true,
+      "code": 403
     },
     "https://weavatar.com/avatar/4B224B7FC28787D78FB6374E17E2F15C?s=640": {
       "ok": true,
@@ -375,6 +375,10 @@
       "ok": true,
       "code": 200
     },
+    "https://blog.msglbo.cn/favicon.ico": {
+      "ok": true,
+      "code": 200
+    },
     "https://cn.cravatar.com/avatar/37d41e2b550633a30f5d41de61c1aa92?s=400&r=G&d=mp&ver=1754413756": {
       "ok": true,
       "code": 200
@@ -383,15 +387,11 @@
       "ok": true,
       "code": 200
     },
-    "https://lb5.net/favicon.ico": {
-      "ok": true,
-      "code": 200
-    },
     "https://www.yveji.com/vis/yveji_logo.svg": {
       "ok": true,
       "code": 200
     },
-    "https://blog.msglbo.cn/favicon.ico": {
+    "https://lb5.net/favicon.ico": {
       "ok": true,
       "code": 200
     },
@@ -403,7 +403,15 @@
       "ok": true,
       "code": 200
     },
+    "https://nmsl.cn/icon.webp": {
+      "ok": true,
+      "code": 200
+    },
     "https://old.okoki.cn/avtar.jpg": {
+      "ok": true,
+      "code": 200
+    },
+    "https://img.htaoo.wxxx.net/img/logo1.png": {
       "ok": true,
       "code": 200
     },
@@ -411,11 +419,7 @@
       "ok": false,
       "code": "ENOTFOUND"
     },
-    "https://nmsl.cn/icon.webp": {
-      "ok": true,
-      "code": 200
-    },
-    "https://img.htaoo.wxxx.net/img/logo1.png": {
+    "https://cdn.wqg.life/common/logo.ico": {
       "ok": true,
       "code": 200
     },
@@ -424,10 +428,6 @@
       "code": 404
     },
     "https://wangxinyang.top/avatar.png": {
-      "ok": true,
-      "code": 200
-    },
-    "https://cdn.wqg.life/common/logo.ico": {
       "ok": true,
       "code": 200
     },
