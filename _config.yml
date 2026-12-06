@@ -29,7 +29,6 @@ category_dir: categories
 code_dir: downloads/code
 i18n_dir: :lang
 skip_render:
-  - admin/** # Decap CMS 后台文件保持原样，不套主题布局、不把 config.yml 转成 json
 
 # Writing
 new_post_name: :title.md # File name of new posts

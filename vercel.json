@@ -5,20 +5,9 @@
   "functions": {
     "api/submit-link.js": {
       "maxDuration": 15
-    },
-    "api/decap-auth.js": {
-      "maxDuration": 15
-    },
-    "api/decap-callback.js": {
-      "maxDuration": 15
     }
   },
   "redirects": [
-    {
-      "source": "/admin",
-      "destination": "/admin/",
-      "permanent": true
-    },
     {
       "source": "/archives/:num",
       "destination": "/:num",
