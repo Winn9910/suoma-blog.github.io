@@ -105,3 +105,14 @@ beian:
   icp_link: 'https://beian.miit.gov.cn/'   # ICP 备案查询链接
   police: ''          # 公安备案号，如 京公网安备 11010102000001号；留空不显示
   police_link: ''     # 公安备案查询链接：留空则按 police 里的数字自动拼查询链接
+
+# ---------- 正文字体 ----------
+# 默认用「霞鹜975圆体」(LXGW 975 Yuan SC)，本地自托管、按博客用字精简分包，
+# 只保留实际用到的 91 个字块（约几 MB），浏览器按需下载。OFL 授权免费商用。
+# 字块文件在 themes/7/source/font/975/，font.css 定义字体族与 unicode-range。
+# 想换回系统字体：把 enable 改成 false。
+font:
+  enable: true
+  name: 'LXGW 975 Yuan SC'
+  css: '/font/975/font.css'
+  fallback: '"Segoe UI", "Microsoft YaHei", Tahoma, sans-serif'
