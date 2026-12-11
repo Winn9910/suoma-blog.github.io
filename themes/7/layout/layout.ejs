@@ -26,10 +26,23 @@
         <link rel="icon" href="<%= url_for(theme.favicon.icon) %>">
     <% } %>
     <% if (theme.font && theme.font.enable && theme.font.css) { %>
-        <% if (theme.font.file) { %>
-        <link rel="preload" as="font" type="font/woff2" href="<%- url_for(theme.font.file) %>" crossorigin>
-        <% } %>
-        <link rel="stylesheet" href="<%- url_for(theme.font.css) %>?v=<%= build_ts() %>">
+        <script>
+            /* 字体延后加载：中文字体包较大，不参与首屏资源竞争。
+               页面 DOM 就绪后 300ms 再拉样式，字体到位才给 body 挂 class，避免 FOUT。 */
+            (function () {
+                function boot() {
+                    setTimeout(function () {
+                        var l = document.createElement('link');
+                        l.rel = 'stylesheet';
+                        l.href = '<%- url_for(theme.font.css) %>?v=<%= build_ts() %>';
+                        l.onload = function () { document.body.classList.add('use-custom-font'); };
+                        document.head.appendChild(l);
+                    }, 300);
+                }
+                if (document.readyState === 'complete' || document.readyState === 'interactive') boot();
+                else document.addEventListener('DOMContentLoaded', boot);
+            })();
+        </script>
     <% } %>
     <script>
         /* 首屏应用保存过的窗口配色，避免刷新时雾紫闪一下 */
@@ -44,7 +57,7 @@
     </script>
 </head>
 
-<body<% if (theme.font && theme.font.enable && theme.font.css) { %> class="use-custom-font"<% } %>>
+<body>
     <div class="win7-loading" id="win7Loading" aria-hidden="true">
         <div class="win7-spinner" role="status" aria-label="加载中"></div>
     </div>
@@ -54,7 +67,7 @@
         <div class="window main-window glass active">
             <div class="title-bar">
                 <div class="title-bar-text">
-                    <img class="win-icon" src="<%- url_for('/image/icon/vista_pc_1.jpg') %>" alt="">
+                    <img class="win-icon" src="<%- url_for('/image/icon/vista_pc_1.webp') %>" alt="">
                     <% if ((is_post() || is_page()) && page.title) { %>
                         <%= page.title %>----<%= config.title %>
                     <% } else { %>

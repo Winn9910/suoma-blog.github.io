@@ -27,7 +27,7 @@ note:
 # ---------- 站点图标 ----------
 favicon:
   enable: true
-  icon: /image/icon/vista_messenger.jpg
+  icon: /image/icon/favicon.png
 
 # ---------- 正文字体 ----------
 # enable: false 一键切回系统字体（Segoe UI / 微软雅黑）。
