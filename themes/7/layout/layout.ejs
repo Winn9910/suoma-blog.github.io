@@ -25,6 +25,12 @@
     <% if (theme.favicon && theme.favicon.enable && theme.favicon.icon) { %>
         <link rel="icon" href="<%= url_for(theme.favicon.icon) %>">
     <% } %>
+    <% if (theme.font && theme.font.enable && theme.font.css) { %>
+        <% if (theme.font.file) { %>
+        <link rel="preload" as="font" type="font/woff2" href="<%- url_for(theme.font.file) %>" crossorigin>
+        <% } %>
+        <link rel="stylesheet" href="<%- url_for(theme.font.css) %>?v=<%= build_ts() %>">
+    <% } %>
     <script>
         /* 首屏应用保存过的窗口配色，避免刷新时雾紫闪一下 */
         (function () {
@@ -38,7 +44,7 @@
     </script>
 </head>
 
-<body>
+<body<% if (theme.font && theme.font.enable && theme.font.css) { %> class="use-custom-font"<% } %>>
     <div class="win7-loading" id="win7Loading" aria-hidden="true">
         <div class="win7-spinner" role="status" aria-label="加载中"></div>
     </div>

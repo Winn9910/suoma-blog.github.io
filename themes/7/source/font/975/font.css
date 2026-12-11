@@ -1,0 +1,40 @@
+/* ======================================
+   霞鹜 975 圆体（子集版：3000 常用汉字）
+   ====================================== */
+
+@font-face {
+    font-family: "SuoMa 975";
+    src: url("/font/975/suoma-975.woff2") format("woff2");
+    /* 单文件覆盖全部字重，避免粗体回退到系统字体造成混排 */
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* 正文与常见界面元素统一使用圆体。
+   body.use-custom-font 前缀的特异性高于 7.css 里的 .window / button 等单类选择器。 */
+body.use-custom-font,
+body.use-custom-font button,
+body.use-custom-font input,
+body.use-custom-font select,
+body.use-custom-font textarea,
+body.use-custom-font .window,
+body.use-custom-font .title-bar,
+body.use-custom-font .title-bar-text,
+body.use-custom-font .window-body {
+    font-family: "SuoMa 975", "Segoe UI", "Microsoft YaHei", Tahoma, sans-serif;
+}
+
+/* 代码保持等宽，不吃圆体 */
+body.use-custom-font pre,
+body.use-custom-font code,
+body.use-custom-font kbd,
+body.use-custom-font samp,
+body.use-custom-font .hljs {
+    font-family: Consolas, "SFMono-Regular", "Liberation Mono", Menlo, Courier, monospace;
+}
+
+/* 便签原本用手写楷体，保留 */
+body.use-custom-font .note-body {
+    font-family: "KaiTi", "楷体", "STKaiti", "Microsoft YaHei", sans-serif;
+}
