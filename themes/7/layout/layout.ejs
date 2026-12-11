@@ -17,15 +17,6 @@
     <% if (config.feed && config.feed.path) { %>
         <link rel="alternate" type="application/rss+xml" title="<%= config.title %>" href="<%= url_for(config.feed.path) %>">
     <% } %>
-    <% if (theme.font && theme.font.enable && theme.font.css) { %>
-        <link rel="stylesheet" href="<%= theme.font.css %>">
-        <style>
-            /* 正文字体可由主题配置切换；代码块/便签等专用字体不受影响 */
-            body.use-custom-font {
-                font-family: <%- "'" + theme.font.name + "', " + theme.font.fallback %>;
-            }
-        </style>
-    <% } %>
     <link rel="stylesheet" href="<%- url_for('vendor/7.css') %>?v=<%= build_ts() %>">
     <link rel="stylesheet" href="<%- url_for('css/style.css') %>?v=<%= build_ts() %>">
     <% if (theme.hljs) { %>
@@ -47,7 +38,7 @@
     </script>
 </head>
 
-<body<% if (theme.font && theme.font.enable) { %> class="use-custom-font"<% } %>>
+<body>
     <div class="win7-loading" id="win7Loading" aria-hidden="true">
         <div class="win7-spinner" role="status" aria-label="加载中"></div>
     </div>
