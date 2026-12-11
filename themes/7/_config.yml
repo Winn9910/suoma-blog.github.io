@@ -29,14 +29,6 @@ favicon:
   enable: true
   icon: /image/icon/favicon.png
 
-# ---------- 正文字体 ----------
-# enable: false 一键切回系统字体（Segoe UI / 微软雅黑）。
-# css 指向主题 source 下的字体样式，file 用于 <link rel="preload"> 预载。
-font:
-  enable: true
-  css: /font/975/font.css
-  file: /font/975/suoma-975.woff2
-
 # ---------- 顶部个人信息 ----------
 profile:
   enable: true
