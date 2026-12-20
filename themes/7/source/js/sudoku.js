@@ -11,32 +11,24 @@
     var keysEl = document.getElementById('sudoku-keys');
     var levelEl = document.getElementById('sudoku-level');
     var newBtn = document.getElementById('sudoku-new');
-    var hintBtn = document.getElementById('sudoku-hint');
-    var noteBtn = document.getElementById('sudoku-note');
     var eraseBtn = document.getElementById('sudoku-erase');
     var checkBtn = document.getElementById('sudoku-check');
     var timeEl = document.getElementById('sudoku-time');
-    var fillEl = document.getElementById('sudoku-fill');
     var diffEl = document.getElementById('sudoku-diff');
     var msgEl = document.getElementById('sudoku-msg');
-    var hintsEl = document.getElementById('sudoku-hints');
 
     // 各難度目標提示數（越少越難）；挖洞時在不破壞唯一解的前提下盡量逼近
     var LEVELS = {
-        easy:       { clues: 42, label: '簡單',   hints: 5 },
-        medium:     { clues: 36, label: '中等',   hints: 4 },
-        'medium-plus': { clues: 31, label: '中等+', hints: 3 },
-        hard:       { clues: 27, label: '困難',   hints: 2 }
+        easy:       { clues: 42, label: '簡單' },
+        medium:     { clues: 36, label: '中等' },
+        'medium-plus': { clues: 31, label: '中等+' },
+        hard:       { clues: 27, label: '困難' }
     };
 
     var puzzle = [];     // 題目給定數字（0 = 空格）
     var solution = [];   // 完整解
     var values = [];     // 玩家目前填入
-    var notes = [];      // 每格候選數 bitmask（bit1..bit9）
-    var locked = [];     // 提示填入的格子，不可再改
     var selected = -1;
-    var noteMode = false;
-    var hintsLeft = 0;
     var seconds = 0;
     var timerId = null;
     var running = false;
@@ -207,7 +199,6 @@
         for (var i = 0; i < 81; i++) {
             var cell = boardEl.children[i];
             var v = values[i];
-            // class
             cell.className = 'sudoku-cell';
             if (i % 9 === 2 || i % 9 === 5) cell.classList.add('col-' + (i % 9 + 1));
             if (i % 9 === 8) cell.classList.add('col-8');
@@ -224,28 +215,8 @@
             if (i === selected) cell.classList.add('selected');
             if (v > 0 && v !== solution[i]) cell.classList.add('error');
 
-            // 內容
-            if (v > 0) {
-                cell.textContent = v;
-            } else if (notes[i] > 0) {
-                var notesBox = document.createElement('div');
-                notesBox.className = 'notes';
-                for (var n = 1; n <= 9; n++) {
-                    var s = document.createElement('span');
-                    s.textContent = (notes[i] & (1 << (n - 1))) ? n : '';
-                    notesBox.appendChild(s);
-                }
-                cell.innerHTML = '';
-                cell.appendChild(notesBox);
-            } else {
-                cell.textContent = '';
-            }
+            cell.textContent = v > 0 ? v : '';
         }
-
-        var filled = 0;
-        for (var j = 0; j < 81; j++) if (values[j] > 0) filled++;
-        fillEl.textContent = '已完成 ' + filled + ' / 81';
-        hintsEl.textContent = '提示 ' + hintsLeft + ' 次';
     }
 
     function setMsg(text, kind) {
@@ -261,59 +232,25 @@
 
     function inputNumber(num) {
         if (selected < 0 || solved) return;
-        if (puzzle[selected] !== 0 || locked[selected]) {
-            setMsg('這格是題目或提示，不能修改', 'bad');
+        if (puzzle[selected] !== 0) {
+            setMsg('這格是題目，不能修改', 'bad');
             return;
         }
         startTimer();
-        if (noteMode) {
-            notes[selected] ^= (1 << (num - 1));
-        } else {
-            values[selected] = num;
-            notes[selected] = 0;
-        }
+        values[selected] = num;
         render();
         checkWin();
     }
 
     function eraseCell() {
         if (selected < 0 || solved) return;
-        if (puzzle[selected] !== 0 || locked[selected]) {
-            setMsg('這格是題目或提示，不能清除', 'bad');
+        if (puzzle[selected] !== 0) {
+            setMsg('這格是題目，不能清除', 'bad');
             return;
         }
         startTimer();
         values[selected] = 0;
-        notes[selected] = 0;
         render();
-    }
-
-    function toggleNote() {
-        noteMode = !noteMode;
-        noteBtn.textContent = '筆記：' + (noteMode ? '開' : '關');
-        setMsg(noteMode ? '筆記模式：輸入數字為候選標記' : '筆記模式已關閉');
-    }
-
-    function useHint() {
-        if (solved) return;
-        if (hintsLeft <= 0) { setMsg('提示次數已用盡', 'bad'); return; }
-        var idx = selected;
-        if (idx < 0 || values[idx] === solution[idx]) {
-            // 找一個尚未填對的格子
-            for (var i = 0; i < 81; i++) {
-                if (values[i] !== solution[i]) { idx = i; break; }
-            }
-        }
-        if (idx < 0) return;
-        startTimer();
-        values[idx] = solution[idx];
-        notes[idx] = 0;
-        locked[idx] = true;
-        hintsLeft--;
-        selected = idx;
-        render();
-        setMsg('已填入一個正確數字', 'ok');
-        checkWin();
     }
 
     function checkBoard() {
@@ -334,6 +271,12 @@
         solved = true;
         stopTimer();
         setMsg('恭喜完成！用時 ' + fmtTime(seconds), 'ok');
+        // 完成彈窗：問是否再開一局
+        setTimeout(function () {
+            if (window.confirm('恭喜完成！用時 ' + fmtTime(seconds) + '。\n\n是否再開一局？')) {
+                newGame();
+            }
+        }, 100);
     }
 
     // ---------- 計時 ----------
@@ -363,12 +306,7 @@
         puzzle = gen.puzzle;
         solution = gen.solution;
         values = puzzle.slice();
-        notes = new Array(81).fill(0);
-        locked = new Array(81).fill(false);
         selected = -1;
-        noteMode = false;
-        noteBtn.textContent = '筆記：關';
-        hintsLeft = level.hints;
         seconds = 0;
         solved = false;
         timeEl.textContent = '時間 00:00';
@@ -385,8 +323,6 @@
 
         if (e.key >= '1' && e.key <= '9') { e.preventDefault(); inputNumber(parseInt(e.key, 10)); return; }
         if (e.key === 'Delete' || e.key === 'Backspace') { e.preventDefault(); eraseCell(); return; }
-        if (e.key === 'n' || e.key === 'N') { e.preventDefault(); toggleNote(); return; }
-        if (e.key === 'h' || e.key === 'H') { e.preventDefault(); useHint(); return; }
 
         var r = selected >= 0 ? Math.floor(selected / 9) : 0;
         var c = selected >= 0 ? selected % 9 : 0;
@@ -401,8 +337,6 @@
 
     // ---------- 綁定 ----------
     newBtn.addEventListener('click', newGame);
-    hintBtn.addEventListener('click', useHint);
-    noteBtn.addEventListener('click', toggleNote);
     eraseBtn.addEventListener('click', eraseCell);
     checkBtn.addEventListener('click', checkBoard);
     levelEl.addEventListener('change', newGame);

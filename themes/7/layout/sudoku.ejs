@@ -13,8 +13,6 @@
                         <option value="easy">簡單</option>
                     </select>
                     <button id="sudoku-new" class="default">新遊戲</button>
-                    <button id="sudoku-hint">提示</button>
-                    <button id="sudoku-note">筆記：關</button>
                     <button id="sudoku-erase">清除</button>
                     <button id="sudoku-check">檢查</button>
                 </div>
@@ -24,16 +22,13 @@
                         <p class="status-bar-field" id="sudoku-time">時間 00:00</p>
                     </div>
                     <div class="status-bar">
-                        <p class="status-bar-field" id="sudoku-fill">已完成 0 / 81</p>
-                    </div>
-                    <div class="status-bar">
                         <p class="status-bar-field" id="sudoku-diff">難度 中等+</p>
                     </div>
                 </div>
 
                 <div class="sudoku-keys" id="sudoku-keys" role="group" aria-label="數字鍵盤"></div>
                 <p class="sudoku-msg" id="sudoku-msg" aria-live="polite">載入中…</p>
-                <p class="sudoku-tip">點格子後按 1–9 輸入 · 方向鍵移動 · Delete 清除 · N 切換筆記 · H 提示</p>
+                <p class="sudoku-tip">點格子後按 1–9 輸入 · 方向鍵移動 · Delete 清除</p>
             </div>
         </div>
     </div>
