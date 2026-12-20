@@ -42,6 +42,11 @@
                             <img src="<%- url_for('/image/icon/vista_messenger.webp') %>" alt="" class="nav-ico"> 友情链接
                         </a>
                     </li>
+                    <li>
+                        <a href="<%- url_for('/sudoku') %>" class="<%= is_current('sudoku') ? 'nav-active' : '' %>">
+                            <img src="<%- url_for('/image/icon/topic/toolbox.webp') %>" alt="" class="nav-ico"> 數獨遊戲
+                        </a>
+                    </li>
                 </ul>
             </details>
         </li>
