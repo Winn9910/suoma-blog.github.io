@@ -1,0 +1,65 @@
+<article class="article-view sudoku-view">
+    <div class="sudoku-wrap">
+        <div class="window active sudoku-window" style="--w7-w-bg:#3d7ebf">
+            <div class="title-bar">
+                <div class="title-bar-text">
+                    <img src="<%- url_for('/image/icon/vista_pc_1.webp') %>" alt="">
+                    數獨 9×9 — 隨機關卡
+                </div>
+                <div class="title-bar-controls">
+                    <button aria-label="Minimize" tabindex="-1"></button>
+                    <button aria-label="Maximize" tabindex="-1"></button>
+                    <button aria-label="Close" tabindex="-1"></button>
+                </div>
+            </div>
+            <div class="window-body has-space sudoku-body">
+                <div class="sudoku-toolbar">
+                    <label for="sudoku-level">難度</label>
+                    <select id="sudoku-level">
+                        <option value="medium">中等</option>
+                        <option value="medium-plus" selected>中等+</option>
+                        <option value="hard">困難</option>
+                        <option value="easy">簡單</option>
+                    </select>
+                    <button id="sudoku-new" class="default">新遊戲</button>
+                    <button id="sudoku-hint">提示</button>
+                    <button id="sudoku-note">筆記：關</button>
+                    <button id="sudoku-erase">清除</button>
+                    <button id="sudoku-check">檢查</button>
+                </div>
+
+                <div class="sudoku-panel">
+                    <div class="sudoku-board" id="sudoku-board" role="grid" aria-label="數獨棋盤"></div>
+
+                    <div class="sudoku-side">
+                        <div class="sudoku-status">
+                            <div class="status-bar">
+                                <p class="status-bar-field" id="sudoku-time">時間 00:00</p>
+                            </div>
+                            <div class="status-bar">
+                                <p class="status-bar-field" id="sudoku-fill">已完成 0 / 81</p>
+                            </div>
+                            <div class="status-bar">
+                                <p class="status-bar-field" id="sudoku-diff">難度 中等+</p>
+                            </div>
+                        </div>
+                        <div class="sudoku-keys" id="sudoku-keys" role="group" aria-label="數字鍵盤"></div>
+                        <p class="sudoku-tip">點格子後按 1–9 輸入 · 方向鍵移動 · Delete 清除 · N 切換筆記</p>
+                        <p class="sudoku-msg" id="sudoku-msg" aria-live="polite">載入中…</p>
+                    </div>
+                </div>
+            </div>
+            <div class="status-bar">
+                <p class="status-bar-field">滑鼠或觸控皆可遊玩</p>
+                <p class="status-bar-field" id="sudoku-hints">提示 3 次</p>
+            </div>
+        </div>
+    </div>
+</article>
+
+<link rel="stylesheet" href="<%- url_for('css/sudoku.css') %>?v=<%= build_ts() %>">
+<script defer src="<%- url_for('js/sudoku.js') %>?v=<%= build_ts() %>"></script>
+<script>
+    // 數獨頁隐藏右下角浮窗，避免擋住操作
+    document.body.classList.add('page-sudoku');
+</script>
