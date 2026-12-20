@@ -11,15 +11,6 @@
     justify-content: center;
 }
 
-.sudoku-window {
-    width: 100%;
-    max-width: 660px;
-}
-
-.sudoku-body {
-    background: #f0f0f0;
-}
-
 /* ---- 工具列 ---- */
 .sudoku-toolbar {
     display: flex;
@@ -42,9 +33,11 @@
 /* ---- 主區：棋盤 + 側欄 ---- */
 .sudoku-panel {
     display: flex;
-    gap: 16px;
+    gap: 18px;
     align-items: flex-start;
     flex-wrap: wrap;
+    width: 100%;
+    max-width: 700px;
 }
 
 /* ---- 棋盤 ---- */
@@ -53,8 +46,9 @@
     grid-template-columns: repeat(9, 1fr);
     grid-template-rows: repeat(9, 1fr);
     width: 396px;
-    height: 396px;
     max-width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
     background: #fff;
     border: 2px solid #1a1a1a;
     box-sizing: border-box;
@@ -135,7 +129,8 @@
 /* ---- 側欄 ---- */
 .sudoku-side {
     flex: 1 1 210px;
-    min-width: 200px;
+    min-width: 0;
+    width: 100%;
     display: flex;
     flex-direction: column;
     gap: 8px;
