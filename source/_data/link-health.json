@@ -97,14 +97,6 @@
       "failCount": 0,
       "lastOk": "2026-12-23 08:50"
     },
-    "https://blog.dao.js.cn/": {
-      "name": "懋和道人",
-      "ok": false,
-      "code": 567,
-      "ms": 1646,
-      "failCount": 9,
-      "lastOk": "2026-12-14 17:13"
-    },
     "https://exyon.ee/": {
       "name": "EXYONE的篝火小屋",
       "ok": true,
@@ -368,10 +360,6 @@
       "code": 200
     },
     "https://www.hansjack.com/favicon.ico": {
-      "ok": true,
-      "code": 200
-    },
-    "https://cn.cravatar.com/avatar/37d41e2b550633a30f5d41de61c1aa92?s=400&r=G&d=mp&ver=1754413756": {
       "ok": true,
       "code": 200
     },
